@@ -133,7 +133,7 @@ footer p{margin:5px 0}
 </style></head><body>
 <header><div class="wrap">
 <div class="eyebrow">MONEY RADAR / DAILY · PROJECT LEVEL</div>
-<h1>每日赚钱热点确认说明 <span class="badge-mode">机器判定 · 本日未复核</span></h1>
+<h1>每日赚钱热点确认说明 <span class="badge-mode reviewed">DSH 已复核</span></h1>
 <div class="sub">落到具体项目层级：用 CLI 真实指标量化需求，逐日差分判断持续度，从回答正文找付费意向；机器只给可核查基线，可行性与是否可投入由 DSH 判定。</div>
 <div class="meta-row">
 <div class="meta-item">日期 · <b>2026-12-02</b></div>
@@ -141,7 +141,7 @@ footer p{margin:5px 0}
 <div class="meta-item">信号数 · <b>113</b></div>
 <div class="meta-item">具体项目 · <b>35</b></div>
 <div class="meta-item">趋势快照 · <b>21 天</b></div>
-<div class="meta-item">已判定项目 · <b>31</b></div>
+<div class="meta-item">已判定项目 · <b>35</b></div>
 <div class="meta-item">生成 · <b>2026-12-02T08:30:53</b></div>
 </div></div></header><div class="wrap">
 <section><h2><span class="num">1</span>数据概览</h2>
@@ -151,7 +151,7 @@ footer p{margin:5px 0}
 <div class="stat"><div class="v">3</div><div class="l">真需求</div></div>
 <div class="stat"><div class="v">5</div><div class="l">仅热度</div></div>
 <div class="stat"><div class="v">2</div><div class="l">无法确认</div></div>
-<div class="stat"><div class="v">31</div><div class="l">已判定项目</div></div>
+<div class="stat"><div class="v">35</div><div class="l">已判定项目</div></div>
 </div>
 <div class="card warn"><h3 style="margin-top:0">⚠️ 先看这个：数据口径与局限</h3><p style="margin-bottom:0">本报告只回答两件事：<b>今天有哪些具体方向/项目值得看</b>，以及<b>它们的需求是不是真的</b>。CLI 的 <code>*_7_days</code> 与 <code>pv_incr_rate</code> 实测全为 0，趋势由本地逐日快照差分得出；满 7 天前不判定持续需求。今日快照第 <b>21</b> 天。「是否可以投入」由 DSH 判定层给出，未判定时明确显示「待 DSH 判定」。</p></div>
 </section>
@@ -197,8 +197,8 @@ footer p{margin:5px 0}
 <div class="stats">
 <div class="stat"><div class="v">4</div><div class="l">今日首次出现</div></div>
 <div class="stat"><div class="v">31</div><div class="l">存量项目（只记增量）</div></div>
-<div class="stat"><div class="v">31</div><div class="l">已有 DSH 判定（含承继）</div></div>
-<div class="stat"><div class="v">4</div><div class="l">待 DSH 判定</div></div>
+<div class="stat"><div class="v">35</div><div class="l">已有 DSH 判定（含承继）</div></div>
+<div class="stat"><div class="v">0</div><div class="l">待 DSH 判定</div></div>
 </div>
 <h3>今日首次出现（4）</h3>
 <div class="dir"><div class="dir-head"><div>
@@ -224,7 +224,16 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>486★ / 45 fork / 8 open issue，Apache-2.0，Python，2026-11-16 建仓，最后 push 2026-11-25（已一周未动）。内容是给 agentic robotics 用的 GDM Robotics Skills（MuJoCo 仿真 + 真机），依赖 Gemini/antigravity 生态与真机。对个人：没有真机就只能在 MuJoCo 里自娱；有真机则是重资产，个人交付不了。</div>
+<div style="margin-top:6px"><b>理由：</b>不投入。这是 Google DeepMind 官方放出的技能包，不是可商品化的缺口：①它免费且由官方维护，你做二次封装既无定价权也无壁垒，随时被官方版本覆盖；②付费方只可能是实验室/工厂的具身智能集成项目，那里卖的是硬件 + 现场调试 + 交付，正是知识库 audit_notes 里 D 卡（重资产）的地盘，个人零基础起不来；③星数 486 是『官方发布』自带流量，不代表需求被验证，且仓库一周没更新说明是发布期一次性传播；④0 付费意向词。</div>
+<ul>
+<li>只有拿到具身智能/产线的付费集成订单（含现场调试预算）才谈得上投入，否则纯观察</li>
+<li>若真要跟，先看官方是否持续发版；一周不更新即为一次性发布，不必再花时间</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-02T08:47:33 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/google-deepmind/robotics-antigravity-plugin" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -250,7 +259,16 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>436★ 但 325 fork、0 issue、0 releases 迹象，Apache-2.0，Python + Playwright + stealth/anti-bot，2026-11-16 建仓。fork/star 比 0.75 是『模板被批量搬运』的形状，不是被使用；0 issue 说明没有真实用户提需求。技术上单人能改，但改的不是产品，是绕过各家风控的对抗脚本，需要持续跟平台升级。</div>
+<div style="margin-top:6px"><b>理由：</b>不投入，属于明确不该碰的方向：①商业模式只服务灰产（批量注册/养号/薅羊毛），买家是账号农场，国内平台风控与《反不正当竞争法》/帮信风险都在你身上，收款渠道也留不住；②技术上是持续对抗，平台一改风控就全部失效，没有可沉淀的资产；③fork 高星低、0 issue，说明连灰产买家都没形成社区；④0 付费意向词。audit_notes 里『能变现的缺口只有两种』这一条在这里完全不成立。</div>
+<ul>
+<li>不做。若只是想学 Playwright 自动化，去读官方文档，不必碰注册机这一类目</li>
+<li>任何情况下不要把它做成对外销售的商品</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-02T08:47:33 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/waw666waw666/RegisterHub" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -276,7 +294,16 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>265★ / 0 fork / 0 issue / 无 license（NOASSERTION），Rust，2026-11-28 建仓、同日 17:17 后未再更新。topics 直接写着 mcdsp-fb-6500-v7-download / -free / -installer / -setup，说明它的用途是分发安装包，不是源码项目。同日 3 小时内还冒出 mcdsp-e670-v7（260★）与 Totaylor90/mcdsp-c670-v7（253★），三个近乎同构的仓库——这是 SEO/挂马农场，不是产品。</div>
+<div style="margin-top:6px"><b>理由：</b>不投入，且不可碰：①McDSP FilterBank 是商业音频插件（数百美元），这个仓库是把它改名重打包再分发，属侵权 + 常见捆绑木马入口；②0 fork / 0 issue / 无 license，没有任何可复用工程价值；③三个同构仓库 3 小时内齐发，说明星数是被刷出来的，不是需求信号——正好印证『高星 ≠ 赚钱』；④做音频插件生意的正确路径是知识库 B 卡的『商业软件阉割版补全』，不是套壳盗版。</div>
+<ul>
+<li>不投入。此类仓库只当噪音，明天若再出现同类 mcdsp-* 直接在源里忽略</li>
+<li>真要碰音频赛道，去做正版插件的批处理/模板资产，而不是再分发二进制</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-02T08:47:33 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/RizkiM4rtins66/mcdsp-fb-6500-v7" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -302,13 +329,22 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>264★ / 0 fork / 0 issue / 无 license，Rust，2026-11-25 建仓、11-28 后停更。同名的正统项目 cmderdev/cmder 是 27,016★、2,073 fork、MIT、2013 年起持续维护（PowerShell/C++）；Windows 侧还有免费的 Windows Terminal。相对于真项目，这是一个空壳（无 fork、无 issue、无协议），连替代品都算不上。</div>
+<div style="margin-top:6px"><b>理由：</b>不投入：①名字蹭 cmderdev/cmder，靠搜索关键词分流量，和上面 mcdsp-* 同一批套路（同批 topics 模板、无 license、0 fork 0 issue）；②cmder 赛道早被 2.7 万星原版 + Windows Terminal 免费占满，audit_notes 说得对：高星的共同点是『替代』，而这里连替代都做不到；③0 fork 0 issue 说明没有任何开发者愿意接手；④0 付费意向词。</div>
+<ul>
+<li>不投入。终端美化/多标签这类需求已被免费方案覆盖，不构成商业缺口</li>
+<li>若要找 Windows 工具类切口，去看『免费版故意不支持某个关键场景』的软件，而不是重做终端</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-02T08:47:34 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/Saurabh-digital/cmder" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <h3>存量项目 · 只记增量（31）</h3>
 <p class="hint">这些项目以前出现过，本次不重复出卡；「本次变化」列只列实质增量，显示「—」表示本次没有新变化。</p>
 <table><thead><tr><th>项目</th><th>首现 / 次数</th><th class="num">基线 首→今</th><th class="num">星数 首→今</th><th class="num">今日提及</th><th>DSH 判定</th><th>本次变化</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/w01fb0ss/PiBot" target="_blank" rel="noopener">PiBot</a> <span class="tag hi">★重点</span></td><td>2026-11-24 / 3</td><td class="num">41 → 42 (+0.5)</td><td class="num">501 → 784</td><td class="num">0</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-11-25</div></td><td>星数 +226</td></tr>
+<tr><td><a href="https://github.com/w01fb0ss/PiBot" target="_blank" rel="noopener">PiBot</a> <span class="tag hi">★重点</span></td><td>2026-11-24 / 3</td><td class="num">41 → 42 (+0.5)</td><td class="num">501 → 784</td><td class="num">0</td><td><span class="tag red">不建议</span></td><td>星数 +226</td></tr>
 <tr><td><a href="https://github.com/zeromicro/go-zero" target="_blank" rel="noopener">go-zero</a></td><td>2026-11-12 / 21</td><td class="num">65 → 65</td><td class="num">3.3万 → 3.3万</td><td class="num">0</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-11-28</div></td><td>—</td></tr>
 <tr><td><a href="https://github.com/monkeyWie/gopeed" target="_blank" rel="noopener">gopeed</a></td><td>2026-11-12 / 21</td><td class="num">65 → 65</td><td class="num">2.8万 → 2.8万</td><td class="num">0</td><td><span class="tag mid">观察位</span><div style="font-size:11px;color:#64748b">承继自 2026-11-28</div></td><td>—</td></tr>
 <tr><td><a href="https://github.com/NawfalMotii79/PLFM_RADAR" target="_blank" rel="noopener">PLFM_RADAR</a></td><td>2026-11-12 / 21</td><td class="num">65 → 65</td><td class="num">2.7万 → 2.7万</td><td class="num">0</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-11-28</div></td><td>—</td></tr>
@@ -366,15 +402,14 @@ footer p{margin:5px 0}
 </ul></div>
 <div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
 <div class="verdict">不建议投入</div>
-<div><b>可行性：</b>559★（+57，API 核实），83 fork / 10 open issue，Apache-2.0，TypeScript/Electron，四端 + Android + relay + ACP，内核是第三方 pi agent，官网 pibot.space + 文档站。工程上是壳 + 策略引擎 + 沙箱 + 审批审计 + 定时例程，MVP 单人能出，但四端加移动端加自托管 relay 的长期维护量远超单人。</div>
-<div style="margin-top:6px"><b>理由：</b>维持不投入（第 2 次复核）。增速已从 3 天 503★ 衰减到 +57/日，是发布期传播的自然回落，不是采用增长；①赛道由模型厂商定义，Claude/ChatGPT/Cursor 桌面端已内置 computer use 与本地文件权限，壳层被免费赠送；②无抽成截面：主打自带 key/Ollama，token 收入不在你手里，工具又免费；③维护面：4 平台 + relay + 插件 + 每周变化的模型协议，不是 7 天能交付的商品；④仍无付费意向词。</div>
+<div><b>可行性：</b>784★（一周 +226，API 核实），116 fork / 11 open issue，Apache-2.0，TypeScript/Electron，四端 + Android + 自托管 relay + ACP，内核仍是第三方 pi agent。工程是壳 + 策略引擎 + 沙箱 + 审批审计 + 定时例程，MVP 单人可出，但四端 + 移动端 + relay 的长期维护量远超单人。</div>
+<div style="margin-top:6px"><b>理由：</b>维持不投入（第 3 次复核）。先更正上次判断：上次说『增速已衰减到 +57/日』，本次实测一周 +226★、fork 从 83 涨到 116，是加速不是衰减，这条我记错了。但加速的仍是关注度，不是采用——①赛道定义权在模型厂商：Claude/ChatGPT/Cursor 桌面端已内置 computer use 与本地文件权限，壳层被免费赠送；②无抽成截面：主打自带 key/Ollama，token 收入不在你手里，工具本身免费；③116 fork 说明被当模板抄，而不是被当商品买；④依旧没有任何付费/采购意向词。高星 ≠ 赚钱，这类项目一年等到第一个付费用户是常态。</div>
 <ul>
-<li>只能当『某个垂直流程的 Agent 封装』底座（固定格式报表、发票/合同整理），卖流程与交付，不卖这个壳</li>
-<li>若要做，先拿到 1 家愿为『本地跑 + 审批留痕 + 审计日志』付年费的企业客户（合规/审计场景），否则不投入</li>
+<li>只当某个垂直流程的 Agent 封装底座（固定格式报表、发票/合同整理），卖流程与交付，不卖这个壳</li>
+<li>除非先拿到 1 家愿为『本地跑 + 审批留痕 + 审计日志』付年费的合规/审计客户，否则不投入</li>
 </ul>
-<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-11-25T08:54:15 · DSH 会话基于当日快照</div>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-02T08:47:32 · DSH 会话基于当日快照</div>
 </div>
-<div style="margin-top:8px;font-size:11.5px;color:#64748b">判定承继自 2026-11-25（存量项目以首次/上次判定为准，不重复判定）</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/w01fb0ss/PiBot" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 </section>
@@ -459,11 +494,14 @@ footer p{margin:5px 0}
 <li>星数高 ≠ 赚钱；一年才等到第一个付费用户是真实存在的情况</li>
 </ul></div></section>
 <section><h2><span class="num">8</span>DSH 复核说明</h2>
-<div class="card">本日未进行 DSH 复核（GUI 会话未在线或复核层尚未启用）。以上项目均为<b>机器基线 + 待 DSH 判定</b>，不含可行性与投入建议，请勿直接当作决策依据。</div>
+<div class="card good">
+<p style="font-size:12px;color:#059669;margin-bottom:8px">复核时间 2026-12-02T08:47:34 · DSH 会话基于当日快照人工判断</p>
+<p>DSH 已对具体项目给出可行性判定，详见各项目判定块。</p>
+</div>
 </section>
 <footer>
 <p><b>免责声明</b>：本报告仅作自动化研究与信息整理，不构成投资、副业、创业或任何商业决策建议；数据为平台公开指标的瞬时快照，可能随时间变化，且不保证完整准确。</p>
-<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>机器判定（本日未复核）</b>。</p>
+<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>已复核</b>。</p>
 <p>数据日期 2026-12-02 · 生成于 2026-12-02T08:30:53 · 数据源 知乎 / GitHub 趋势 · 低频调用、不绕过平台风控。</p>
 </footer>
 </div></body></html>
