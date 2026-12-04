@@ -133,7 +133,7 @@ footer p{margin:5px 0}
 </style></head><body>
 <header><div class="wrap">
 <div class="eyebrow">MONEY RADAR / DAILY · PROJECT LEVEL</div>
-<h1>每日赚钱热点确认说明 <span class="badge-mode">机器判定 · 本日未复核</span></h1>
+<h1>每日赚钱热点确认说明 <span class="badge-mode reviewed">DSH 已复核</span></h1>
 <div class="sub">落到具体项目层级：用 CLI 真实指标量化需求，逐日差分判断持续度，从回答正文找付费意向；机器只给可核查基线，可行性与是否可投入由 DSH 判定。</div>
 <div class="meta-row">
 <div class="meta-item">日期 · <b>2026-12-04</b></div>
@@ -141,7 +141,7 @@ footer p{margin:5px 0}
 <div class="meta-item">信号数 · <b>111</b></div>
 <div class="meta-item">具体项目 · <b>41</b></div>
 <div class="meta-item">趋势快照 · <b>23 天</b></div>
-<div class="meta-item">已判定项目 · <b>36</b></div>
+<div class="meta-item">已判定项目 · <b>41</b></div>
 <div class="meta-item">生成 · <b>2026-12-04T08:30:51</b></div>
 </div></div></header><div class="wrap">
 <section><h2><span class="num">1</span>数据概览</h2>
@@ -151,7 +151,7 @@ footer p{margin:5px 0}
 <div class="stat"><div class="v">3</div><div class="l">真需求</div></div>
 <div class="stat"><div class="v">6</div><div class="l">仅热度</div></div>
 <div class="stat"><div class="v">3</div><div class="l">无法确认</div></div>
-<div class="stat"><div class="v">36</div><div class="l">已判定项目</div></div>
+<div class="stat"><div class="v">41</div><div class="l">已判定项目</div></div>
 </div>
 <div class="card warn"><h3 style="margin-top:0">⚠️ 先看这个：数据口径与局限</h3><p style="margin-bottom:0">本报告只回答两件事：<b>今天有哪些具体方向/项目值得看</b>，以及<b>它们的需求是不是真的</b>。CLI 的 <code>*_7_days</code> 与 <code>pv_incr_rate</code> 实测全为 0，趋势由本地逐日快照差分得出；满 7 天前不判定持续需求。今日快照第 <b>23</b> 天。「是否可以投入」由 DSH 判定层给出，未判定时明确显示「待 DSH 判定」。</p></div>
 </section>
@@ -201,8 +201,8 @@ footer p{margin:5px 0}
 <div class="stats">
 <div class="stat"><div class="v">5</div><div class="l">今日首次出现</div></div>
 <div class="stat"><div class="v">36</div><div class="l">存量项目（只记增量）</div></div>
-<div class="stat"><div class="v">36</div><div class="l">已有 DSH 判定（含承继）</div></div>
-<div class="stat"><div class="v">5</div><div class="l">待 DSH 判定</div></div>
+<div class="stat"><div class="v">41</div><div class="l">已有 DSH 判定（含承继）</div></div>
+<div class="stat"><div class="v">0</div><div class="l">待 DSH 判定</div></div>
 </div>
 <h3>今日首次出现（5）</h3>
 <div class="dir"><div class="dir-head"><div>
@@ -229,7 +229,15 @@ footer p{margin:5px 0}
 <li>⚠ 星数未核实（今日新发现项目，尚未经 GitHub API 校验）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>本次用 GitHub API 核实：12,220★ / 3,914 fork / 32 open issue / 45KB，C 语言、GPL-3.0，建仓 2015-05，README 最后实质提交停在 2018-01，已 8 年未动。正文只有 httpd.c（16KB）+ simpleclient.c + htdocs，是 J. David Blackstone 1999 年那个不到 500 行 HTTP Server 的中文注释版，定位是『学服务器原理』的教学样本。快照标 verified_stars=false，星数已在此核实。</div>
+<div style="margin-top:6px"><b>理由：</b>不投入。①它是教学材料不是产品：买它等于花钱买一个免费教程，0 付费截面；②GPL-3.0 且 8 年无维护，连二开做组件也拿不到可用维护；③出现只因命中知乎『一千行以下值得学习的小型开源项目』这类求知型问题，属数据源噪声，不是需求信号（audit_notes 第 4/6 条）；④12,220★ 是 8 年累积的教程声望，不是买家信号。</div>
+<ul>
+<li>只当 C 网络编程读物，不作为标的；后续若再出现同类『教学型小项目』，直接按 category=学习样本忽略</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-04T08:46:58 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://www.zhihu.com/api/v4/answers/2656799006" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -256,7 +264,15 @@ footer p{margin:5px 0}
 <li>⚠ 星数未核实（今日新发现项目，尚未经 GitHub API 校验）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>本次 API 核实：526★ / 110 fork / 0 open issue / 124KB，Python、MIT，上架 PyPI，最后 push 2024-09-23，最近提交只是 dependabot 升级 GitHub Actions。功能是终端里的番茄钟（tomato.py 4KB），作者自己已在 README 里链到 Rust 重写版，等于承认这个 Python 版进入维护末期。</div>
+<div style="margin-top:6px"><b>理由：</b>不投入。①番茄钟是『人人会写、到处免费』的品类：Forest/各类专注 App、浏览器扩展、系统提醒全覆盖，用户对此心理价位为零；②CLI 形态尤其没有付费可能，改造成 GUI/移动端等于重做一个红海产品；③它出现同样源于『小型开源项目推荐』答案，是求知型内容不是购买意向（audit_notes 第 6 条）；④526★ / 110 fork 只反映『代码短好读』。</div>
+<ul>
+<li>只作为练手模板，不作为标的</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-04T08:46:58 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://www.zhihu.com/api/v4/answers/2656799006" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -282,7 +298,15 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>API 核实 334★，但 forks=0 / open_issues=0 / watchers=0 / 305KB，Rust + NOASSERTION，2026-11-28 建仓当日 17:16 后停更；无 release、无构建产物。files/ 下 cli.rs 1123B、config.rs 1263B、errors.rs 1135B、installer.rs 991B、registry.rs 1009B —— 全是约 1KB 的安装器桩，还混着 lib/paths.lua、internal/cli.go 两种不相干语言，没有任何可执行的等价实现。topics 直接是 newfangled-equivocate-download / -free / -installer / -setup，配 GitHub Pages 落地页。owner hubscripttrue7044 建号于 2026-11-28T08:19:13Z（与建仓同日），4 个公开仓库、3 followers。&#x27;Newfangled Equivocate&#x27; 本身不是任何真实商业软件名。</div>
+<div style="margin-top:6px"><b>理由：</b>不投入，且不可碰。①与 12-02/12-03 已判的 mcdsp-* / transmit-5 / play-ht-* 完全同构：新号 + 当日建仓 + files/ 安装器桩 + -download/-installer 话题 + Pages 落地页，是成套的刷星/挂马农场；②0 fork / 0 issue / 0 watcher 说明没有任何真实使用者，334★ 是刷出来的，不能当需求证据（audit_notes 第 6 条）；③源码是空壳，谈不上二开；④这类仓库的实际分发物是 exe 安装包，落盘即风险。</div>
+<ul>
+<li>不投入。建议在 github_trend 源按 owner 特征（建号 &lt; 30 天 + files/ 安装器桩 + 话题含 -download/-installer + 0 fork）直接过滤，不再逐个人工判</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-04T08:46:59 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/hubscripttrue7044/newfangled-equivocate" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -308,7 +332,15 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>API 核实 334★，forks=0 / open_issues=0 / watchers=0 / 291KB，Rust + NOASSERTION，2026-11-25 建仓、11-28 停更，无 release。files/ 只有 cli.rs 1109B、installer.rs 983B、registry.rs 990B、updater.rs 931B、version.rs 700B 五个桩文件。owner olgadesign04 建号于 2026-11-22T10:47:20Z，全站只有这 1 个仓库、0 followers。Mathworks Simscape 是 MATLAB/Simulink 里的商业物理建模工具箱，授权为按年订阅的付费产品，从未开源。</div>
+<div style="margin-top:6px"><b>理由：</b>不投入，且不可碰。①这是套商业软件名做盗版/挂马分发的仓库：名字、描述、README 都在冒充 MathWorks 的商业工具，实际没有一行实现；②账号 11-22 建号、3 天后建仓、0 关注者，是典型的一次性铺号；③与今日 newfangled-equivocate、mcdsp-e670-v7 同批，属同一模板批量生产；④即使退一步看『工程仿真工具』赛道，买家是企业研发团队、采购走 MathWorks 代理，个人既无授权也无交付资质，无任何可切截面（audit_notes 第 6 条）。</div>
+<ul>
+<li>不投入。同批过滤规则同上，勿因为出现『MATLAB/Simulink』这类高价软件名就误判为商机</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-04T08:46:59 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/olgadesign04/mathworks-simscape" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -334,7 +366,15 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>API 核实 333★，forks=0 / open_issues=0 / watchers=0 / 244KB，Rust + NOASSERTION，2026-11-28 建仓当日停更，无 release。files/：cli.rs 1084B、errors.rs 1127B、logger.rs 1377B、paths.rs 853B、registry.rs 950B，另加 lib/store.ts、app/config.ts——同样是空壳桩 + 混语言凑数。owner RizkiM4rtins66 建号 2026-11-27T18:15:02Z，4 个公开仓库，正是 12-03 已判 mcdsp-fb-6500-v7 的同一个账号；今日又以同模板起了 mcdsp-e670-v7（333★）。</div>
+<div style="margin-top:6px"><b>理由：</b>维持不投入，且今日证据更硬：①同一个 owner 在 3 天内复制出第二个 mcdsp-* 仓库，这是铺号流水线而非项目迭代；②0 fork / 0 issue / 0 watcher / 无 release，没有任何真实使用者与分发记录；③McDSP E670 是数百美元的商业音频插件，此仓库是改名重打包分发，侵权且常捆绑木马；④12-03 已对同 owner 的 mcdsp-fb-6500-v7 判 no 并建议按 owner 过滤，今日再次出现说明源侧过滤未生效，应改到 GitHub 搜索层按 owner 建号时间排除。</div>
+<ul>
+<li>不投入。建议把 owner=RizkiM4rtins66 / hubscripttrue7044 / olgadesign04 一类『建号 &lt; 30 天 + 单日建仓 + files/ 桩 + 0 fork』的账号加入 trend 源黑名单，避免每日重复占位</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-04T08:46:59 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/RizkiM4rtins66/mcdsp-e670-v7" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <h3>存量项目 · 只记增量（36）</h3>
@@ -459,11 +499,14 @@ footer p{margin:5px 0}
 <li>星数高 ≠ 赚钱；一年才等到第一个付费用户是真实存在的情况</li>
 </ul></div></section>
 <section><h2><span class="num">8</span>DSH 复核说明</h2>
-<div class="card">本日未进行 DSH 复核（GUI 会话未在线或复核层尚未启用）。以上项目均为<b>机器基线 + 待 DSH 判定</b>，不含可行性与投入建议，请勿直接当作决策依据。</div>
+<div class="card good">
+<p style="font-size:12px;color:#059669;margin-bottom:8px">复核时间 2026-12-04T08:46:59 · DSH 会话基于当日快照人工判断</p>
+<p>DSH 已对具体项目给出可行性判定，详见各项目判定块。</p>
+</div>
 </section>
 <footer>
 <p><b>免责声明</b>：本报告仅作自动化研究与信息整理，不构成投资、副业、创业或任何商业决策建议；数据为平台公开指标的瞬时快照，可能随时间变化，且不保证完整准确。</p>
-<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>机器判定（本日未复核）</b>。</p>
+<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>已复核</b>。</p>
 <p>数据日期 2026-12-04 · 生成于 2026-12-04T08:30:51 · 数据源 知乎 / GitHub 趋势 · 低频调用、不绕过平台风控。</p>
 </footer>
 </div></body></html>
