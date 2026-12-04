@@ -500,8 +500,16 @@ footer p{margin:5px 0}
 </ul></div></section>
 <section><h2><span class="num">8</span>DSH 复核说明</h2>
 <div class="card good">
-<p style="font-size:12px;color:#059669;margin-bottom:8px">复核时间 2026-12-04T08:46:59 · DSH 会话基于当日快照人工判断</p>
-<p>DSH 已对具体项目给出可行性判定，详见各项目判定块。</p>
+<p style="font-size:12px;color:#059669;margin-bottom:8px">复核时间 2026-12-04T08:47:58 · DSH 会话基于当日快照人工判断</p>
+<p>今日新增 5 个项目（其中 GitHub 趋势 3 个、知乎 2 个），存量 36 个项目里 0 个有实质变化，因此今日只需判新来的 5 个。结论是 5 个全部 no，今日新增里没有一个值得投入：3 个趋势项目（newfangled-equivocate / mathworks-simscape / mcdsp-e670-v7）经 API 核实是同一模板的刷星挂马农场（建号 &lt; 30 天、files/ 全是 1KB 安装器桩、0 fork / 0 issue / 无 release），2 个知乎项目（Tinyhttpd 12,220★、tomato-clock 526★）是『值得学习的小型开源项目』这类求知型答案带出来的教学样本，不是需求信号。今日没有 go，也没有新增 watch，观察位维持此前 3 个（X-AnyLabeling、gopeed、Ghost-Downloader-3 / TwinDesk）。</p>
+<ul class="pts">
+<li>判定范围：is_new=true 的 5 个项目，与 dsh_verdict 为空的项目完全重合；存量 36 个项目判定全部承继，未重讲。</li>
+<li>今日新增 5 个、GitHub 趋势 3 个、存量 36 个里实质变化 0 个（material_change 全为 false，delta 只有星数微动）。</li>
+<li>刷星农场已连续第 3 天出现同一模板（12-02 mcdsp-*/transmit-5、12-03 mcdsp-fb-6500-v7、今日再 +3）。识别特征固定：owner 建号 &lt; 30 天 + 建仓当日即停更 + files/ 全是 1KB 级安装器桩 + topics 带 -download/-installer + GitHub Pages 落地页 + 0 fork/0 issue/无 release。建议在 trend 源按 owner 特征做硬过滤，而不是每天人工判一遍。</li>
+<li>Tinyhttpd 与 tomato-clock 同时出现，说明知乎『小型开源项目推荐』类问题会持续把教学型仓库灌进项目池；这类条目的正确处置是忽略，而非按星数给分——机器基线给的 50.0 分来自 204 赞同，与商业价值无关。</li>
+<li>今日趋势源仍以『套商业软件名』为主（MATLAB Simscape、McDSP E670、Newfangled Equivate），与 audit_notes 第 4 条一致：高星项目的共同点是『替代收费软件』，但这类『替代』是盗版分发，不是可交付产品。</li>
+<li>唯一可继续跟的仍是本地批处理 + B 端流程方向（X-AnyLabeling 观察位），但今日无新增证据推动它升级为 go。</li>
+</ul>
 </div>
 </section>
 <footer>
