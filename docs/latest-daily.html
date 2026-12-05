@@ -133,7 +133,7 @@ footer p{margin:5px 0}
 </style></head><body>
 <header><div class="wrap">
 <div class="eyebrow">MONEY RADAR / DAILY · PROJECT LEVEL</div>
-<h1>每日赚钱热点确认说明 <span class="badge-mode">机器判定 · 本日未复核</span></h1>
+<h1>每日赚钱热点确认说明 <span class="badge-mode reviewed">DSH 已复核</span></h1>
 <div class="sub">落到具体项目层级：用 CLI 真实指标量化需求，逐日差分判断持续度，从回答正文找付费意向；机器只给可核查基线，可行性与是否可投入由 DSH 判定。</div>
 <div class="meta-row">
 <div class="meta-item">日期 · <b>2026-12-05</b></div>
@@ -141,7 +141,7 @@ footer p{margin:5px 0}
 <div class="meta-item">信号数 · <b>109</b></div>
 <div class="meta-item">具体项目 · <b>34</b></div>
 <div class="meta-item">趋势快照 · <b>24 天</b></div>
-<div class="meta-item">已判定项目 · <b>33</b></div>
+<div class="meta-item">已判定项目 · <b>34</b></div>
 <div class="meta-item">生成 · <b>2026-12-05T08:31:16</b></div>
 </div></div></header><div class="wrap">
 <section><h2><span class="num">1</span>数据概览</h2>
@@ -151,7 +151,7 @@ footer p{margin:5px 0}
 <div class="stat"><div class="v">3</div><div class="l">真需求</div></div>
 <div class="stat"><div class="v">5</div><div class="l">仅热度</div></div>
 <div class="stat"><div class="v">1</div><div class="l">无法确认</div></div>
-<div class="stat"><div class="v">33</div><div class="l">已判定项目</div></div>
+<div class="stat"><div class="v">34</div><div class="l">已判定项目</div></div>
 </div>
 <div class="card warn"><h3 style="margin-top:0">⚠️ 先看这个：数据口径与局限</h3><p style="margin-bottom:0">本报告只回答两件事：<b>今天有哪些具体方向/项目值得看</b>，以及<b>它们的需求是不是真的</b>。CLI 的 <code>*_7_days</code> 与 <code>pv_incr_rate</code> 实测全为 0，趋势由本地逐日快照差分得出；满 7 天前不判定持续需求。今日快照第 <b>24</b> 天。「是否可以投入」由 DSH 判定层给出，未判定时明确显示「待 DSH 判定」。</p></div>
 </section>
@@ -200,8 +200,8 @@ footer p{margin:5px 0}
 <div class="stats">
 <div class="stat"><div class="v">1</div><div class="l">今日首次出现</div></div>
 <div class="stat"><div class="v">33</div><div class="l">存量项目（只记增量）</div></div>
-<div class="stat"><div class="v">33</div><div class="l">已有 DSH 判定（含承继）</div></div>
-<div class="stat"><div class="v">1</div><div class="l">待 DSH 判定</div></div>
+<div class="stat"><div class="v">34</div><div class="l">已有 DSH 判定（含承继）</div></div>
+<div class="stat"><div class="v">0</div><div class="l">待 DSH 判定</div></div>
 </div>
 <h3>今日首次出现（1）</h3>
 <div class="dir"><div class="dir-head"><div>
@@ -227,7 +227,16 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>API 核实 333★，但 forks=0 / open_issues=0 / subscribers=0 / 275KB，Rust + NOASSERTION，2026-11-28T15:06:52Z 建仓、同日 17:16:30 后停更，无 release。owner greenteamsky 建号于 2026-11-28T08:14:07Z（比建仓早 7 小时），4 个公开仓库里 3 个是当日铺的 0★ 蹭名仓库（Chart.js 45MB、my-js-snippets、my-ml-tools）。files/ 只有 cli.rs 1084B、errors.rs 1127B、logger.rs 1377B、paths.rs 853B、telemetry.rs 1181B、version.rs 690B 六个约 1KB 的安装器桩；所谓 Rust 桌面应用里塞了一个 /app/config.php，属混语言凑数。CHANGELOG 自认『Initial reference page』，即仓库里根本没有实现，而 README 却明确指导用户运行 memlabs-cli.exe / MemLabs.exe 安装包并开 GitHub Pages 落地页。技术上当然能『二开』，但能二开的只有空壳，没有一行可复用的产品代码。</div>
+<div style="margin-top:6px"><b>理由：</b>不投入，且不可碰。①与 12-02/12-03/12-04 已判的 6 个项目完全同构：mcdsp-fb-6500-v7、mcdsp-e670-v7、transmit-5、newfangled-equivocate、mathworks-simscape —— 新号 + 当日建仓 + files/ 安装器桩 + -download/-free/-installer/-setup 话题 + Pages 落地页，是同一套刷星/挂马流水线，只是换了名字；②0 fork / 0 issue / 0 watcher / 无 release，333★ 是刷出来的，不能当需求证据（audit_notes 第 6 条：星数高 ≠ 赚钱，此处连真实使用者都没有）；③它顶着『离线/隐私/不上传』这个 audit_notes 第 1、2 条明令不可采信的推广话术包装，正是 2026-07~11 那波内容农场推广文的标准模板，不能因为出现就给机会；④即便退一步只当『个人知识库/笔记工具』赛道看，也正面对撞 Obsidian / Logseq / Anytype / SiYuan 这些免费且成熟的产品，不存在付费缺口（audit_notes 第 4 条：能变现的只有商业软件阉割版补全、在线工具做不了的本地批处理两种，笔记工具两者都不占）；⑤实际分发物是 exe 安装包，落盘即风险。</div>
+<ul>
+<li>若后续出现该 owner（greenteamsky）或同模板（files/ 安装器桩 + -download/-installer 话题 + 当日建仓）的仓库，一律直接 no，不再逐个复核；建议在源侧 GitHub 搜索层按 owner 建号时间 + forks=0 + 话题含 -installer 做前置过滤。</li>
+<li>要把『个人知识库/笔记工具』重新纳入视野，前提是能指出 Obsidian/Logseq 明确做不了、且有真实付费成交证据（不是推广文）的具体场景，否则维持 no。</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-05T08:47:39 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/greenteamsky/mem-labs-2026" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <h3>存量项目 · 只记增量（33）</h3>
@@ -349,11 +358,25 @@ footer p{margin:5px 0}
 <li>星数高 ≠ 赚钱；一年才等到第一个付费用户是真实存在的情况</li>
 </ul></div></section>
 <section><h2><span class="num">8</span>DSH 复核说明</h2>
-<div class="card">本日未进行 DSH 复核（GUI 会话未在线或复核层尚未启用）。以上项目均为<b>机器基线 + 待 DSH 判定</b>，不含可行性与投入建议，请勿直接当作决策依据。</div>
+<div class="card good">
+<p style="font-size:12px;color:#059669;margin-bottom:8px">复核时间 2026-12-05T08:49:30 · DSH 会话基于当日快照人工判断</p>
+<p>今日新增 1 个项目（其中 GitHub 趋势 1 个）、存量 33 个项目里 0 个有实质变化，其余全部承继此前判定，不改判。唯一新增的 greenteamsky/mem-labs-2026 经 GitHub API 核实为刷星/挂马农场模板的第七个同构仓库（建号当日建仓、files/ 只有 6 个约 1KB 安装器桩、0 fork/0 issue/0 watcher、CHANGELOG 自认『Initial reference page』却指导下载 exe），判 no。结论：今日新增项目里没有任何值得投入的标的，当天无 go。更值得处理的是源侧问题——GitHub 趋势源已连续 4 天稳定产出同一模板的空壳仓库，A 段过滤没拦住，应当前置排除。</p>
+<ul class="pts">
+<li>判定范围：today_focus=true 与 dsh_verdict 为空的并集，今日恰好只有 1 个（greenteamsky/mem-labs-2026，is_new=true）。34 个项目现已全部有判定，无『待 DSH 判定』残留。</li>
+<li>greenteamsky/mem-labs-2026 判 no。硬证据：owner 建号 2026-11-28T08:14:07Z、7 小时后建仓、同日 17:16 停更；4 个仓库里 3 个是当天铺的 0★ 蹭名仓库；files/ 六个桩文件 + /app/config.php 混语言凑数；CHANGELOG 只写『Initial reference page』，说明仓库没有实现，而 README 却指导运行 memlabs-cli.exe / MemLabs.exe 并挂了 Pages 落地页；0 fork / 0 issue / 0 subscriber / 无 release，333★ 不能当需求证据。</li>
+<li>这条与 12-02 起已判的 mcdsp-fb-6500-v7、mcdsp-e670-v7、transmit-5、newfangled-equivocate、mathworks-simscape、RegisterHub 完全同构（新号 + 当日建仓 + 安装器桩 + -download/-installer 话题 + Pages 落地页），已第 7 次出现。判断本身不再有信息量，剩下的只是过滤成本。</li>
+<li>给 A 段的可执行建议：在 GitHub 搜索层就按 (a) owner 建号早于仓库 ≤7 天、(b) forks=0 且 open_issues=0、(c) topics 含 *-installer / *-download 三条组合前置排除；这能一次性清掉这批模板仓库，比在 B 段逐个复核划算。</li>
+<li>该仓库还顶着『离线/隐私/不上传』的话术包装——正是 audit_notes 第 1、2 条明令不可采信的 2026-07~11 推广文模板，此处再次印证第 3 条：这类叙事是包装而非需求。</li>
+<li>即便退一步只当『个人知识库/笔记工具』赛道看也不成立：正面对撞 Obsidian / Logseq / Anytype / SiYuan 这些免费成熟产品，既不属于 audit_notes 第 4 条的有效缺口（商业软件阉割版补全、在线工具做不了的本地批处理），也没有任何付费意向证据。</li>
+<li>存量侧：33 个承继项目今日 material_change 全为 0，星数与提及无有效变动，按增量规则不重讲、不改判。星数 500+ 的零散挪动（如 mcdsp 系 +71 一类）此前已定性为刷星回摆，不再重复论证。</li>
+<li>方向面：records 显示『AI 变现』score +26.2、『接单』-17.8 且标记 verdict_changed，其余方向均小幅波动，无足够证据推翻方向卡结论——A（本地批处理）★★★★★、B（商业软件补全）★★★★☆ 维持 keep，C 仍 degraded，D 仍 observe。broad_topics 新增朝鲜 / ChatGPT / 学术 / 颜宁 / 虚拟货币 5 个话题但各仅 2 hits，属噪声级，不构成方向信号。</li>
+<li>方法论提醒（对日后续跑）：今天的结论是『无标的』，不是『无事可做』。方向卡 A/B 仍然没有当日样本被证伪，明天若出现带真实付费意向的项目，应优先按 A/B 的定义去核，而不是被 github_trend 的高星空壳牵着走。</li>
+</ul>
+</div>
 </section>
 <footer>
 <p><b>免责声明</b>：本报告仅作自动化研究与信息整理，不构成投资、副业、创业或任何商业决策建议；数据为平台公开指标的瞬时快照，可能随时间变化，且不保证完整准确。</p>
-<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>机器判定（本日未复核）</b>。</p>
+<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>已复核</b>。</p>
 <p>数据日期 2026-12-05 · 生成于 2026-12-05T08:31:16 · 数据源 知乎 / GitHub 趋势 · 低频调用、不绕过平台风控。</p>
 </footer>
 </div></body></html>
