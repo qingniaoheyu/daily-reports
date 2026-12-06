@@ -133,7 +133,7 @@ footer p{margin:5px 0}
 </style></head><body>
 <header><div class="wrap">
 <div class="eyebrow">MONEY RADAR / DAILY · PROJECT LEVEL</div>
-<h1>每日赚钱热点确认说明 <span class="badge-mode">机器判定 · 本日未复核</span></h1>
+<h1>每日赚钱热点确认说明 <span class="badge-mode reviewed">DSH 已复核</span></h1>
 <div class="sub">落到具体项目层级：用 CLI 真实指标量化需求，逐日差分判断持续度，从回答正文找付费意向；机器只给可核查基线，可行性与是否可投入由 DSH 判定。</div>
 <div class="meta-row">
 <div class="meta-item">日期 · <b>2026-12-06</b></div>
@@ -141,7 +141,7 @@ footer p{margin:5px 0}
 <div class="meta-item">信号数 · <b>110</b></div>
 <div class="meta-item">具体项目 · <b>40</b></div>
 <div class="meta-item">趋势快照 · <b>25 天</b></div>
-<div class="meta-item">已判定项目 · <b>38</b></div>
+<div class="meta-item">已判定项目 · <b>40</b></div>
 <div class="meta-item">生成 · <b>2026-12-06T08:30:50</b></div>
 </div></div></header><div class="wrap">
 <section><h2><span class="num">1</span>数据概览</h2>
@@ -151,7 +151,7 @@ footer p{margin:5px 0}
 <div class="stat"><div class="v">3</div><div class="l">真需求</div></div>
 <div class="stat"><div class="v">7</div><div class="l">仅热度</div></div>
 <div class="stat"><div class="v">0</div><div class="l">无法确认</div></div>
-<div class="stat"><div class="v">38</div><div class="l">已判定项目</div></div>
+<div class="stat"><div class="v">40</div><div class="l">已判定项目</div></div>
 </div>
 <div class="card warn"><h3 style="margin-top:0">⚠️ 先看这个：数据口径与局限</h3><p style="margin-bottom:0">本报告只回答两件事：<b>今天有哪些具体方向/项目值得看</b>，以及<b>它们的需求是不是真的</b>。CLI 的 <code>*_7_days</code> 与 <code>pv_incr_rate</code> 实测全为 0，趋势由本地逐日快照差分得出；满 7 天前不判定持续需求。今日快照第 <b>25</b> 天。「是否可以投入」由 DSH 判定层给出，未判定时明确显示「待 DSH 判定」。</p></div>
 </section>
@@ -199,8 +199,8 @@ footer p{margin:5px 0}
 <div class="stats">
 <div class="stat"><div class="v">2</div><div class="l">今日首次出现</div></div>
 <div class="stat"><div class="v">38</div><div class="l">存量项目（只记增量）</div></div>
-<div class="stat"><div class="v">38</div><div class="l">已有 DSH 判定（含承继）</div></div>
-<div class="stat"><div class="v">2</div><div class="l">待 DSH 判定</div></div>
+<div class="stat"><div class="v">40</div><div class="l">已有 DSH 判定（含承继）</div></div>
+<div class="stat"><div class="v">0</div><div class="l">待 DSH 判定</div></div>
 </div>
 <h3>今日首次出现（2）</h3>
 <div class="dir"><div class="dir-head"><div>
@@ -226,7 +226,17 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh watch"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">观察位 · 暂不投入</div>
+<div><b>可行性：</b>技术可行：生成式 UI 已是成熟赛道，作者用 UI SDK + DESIGN.md 免组件目录的思路清晰，能出原型。获客与变现不现实：该赛道已有 v0/Vercel、Builder.io、Cursor 等大量获投玩家，358 星的两周新仓库没有任何付费意向证据，也没有可核实的差异化商业缺口。</div>
+<div style="margin-top:6px"><b>理由：</b>GitHub 趋势新起量仓库（星数 358 经 API 核实），但无知乎付费意向信号、money_hits 为空；生成式 UI 是资金密集的红海，纯开源工具库难以与获投产品竞争，星数高不等于赚钱，暂不投入。</div>
+<ul>
+<li>出现明确付费/成交意向词或付费产品形态</li>
+<li>形成可核实的差异化缺口（如本地/自托管生成式 UI 替代云端 v0）</li>
+<li>星数与真实使用量（下载/issue 活跃）持续增长且非刷量</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-06T08:45:59 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/wzc520pyfm/open-intelligent-ui" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -252,7 +262,17 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh watch"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">观察位 · 暂不投入</div>
+<div><b>可行性：</b>技术可行：C# 桌面定制，Windows 美化需求真实存在，获客可能踩中「替换收费美化工具（StartAllBack/Start11/Nexus Dock 等）」的缺口。但当前仅 340 星、创建 11 天，产品未成熟，无付费意向词、money_hits 为空，商业缺口尚未核实。</div>
+<div style="margin-top:6px"><b>理由：</b>GitHub 趋势新起量仓库（星数 340 经 API 核实），对应真实桌面美化需求，存在「替代收费定制工具」的潜在缺口，但零付费意向证据、仓库极新，缺口能否变现未核实，暂观察。</div>
+<ul>
+<li>产品可用并产生真实装机/使用量</li>
+<li>核实「替代 StartAllBack/Start11/Nexus Dock 等收费美化工具」缺口确有付费人群</li>
+<li>出现明确付费/成交意向信号</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-06T08:46:00 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/guruswarupa/PearUI" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <h3>存量项目 · 只记增量（38）</h3>
@@ -379,11 +399,14 @@ footer p{margin:5px 0}
 <li>星数高 ≠ 赚钱；一年才等到第一个付费用户是真实存在的情况</li>
 </ul></div></section>
 <section><h2><span class="num">8</span>DSH 复核说明</h2>
-<div class="card">本日未进行 DSH 复核（GUI 会话未在线或复核层尚未启用）。以上项目均为<b>机器基线 + 待 DSH 判定</b>，不含可行性与投入建议，请勿直接当作决策依据。</div>
+<div class="card good">
+<p style="font-size:12px;color:#059669;margin-bottom:8px">复核时间 2026-12-06T08:46:00 · DSH 会话基于当日快照人工判断</p>
+<p>DSH 已对具体项目给出可行性判定，详见各项目判定块。</p>
+</div>
 </section>
 <footer>
 <p><b>免责声明</b>：本报告仅作自动化研究与信息整理，不构成投资、副业、创业或任何商业决策建议；数据为平台公开指标的瞬时快照，可能随时间变化，且不保证完整准确。</p>
-<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>机器判定（本日未复核）</b>。</p>
+<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>已复核</b>。</p>
 <p>数据日期 2026-12-06 · 生成于 2026-12-06T08:30:50 · 数据源 知乎 / GitHub 趋势 · 低频调用、不绕过平台风控。</p>
 </footer>
 </div></body></html>
