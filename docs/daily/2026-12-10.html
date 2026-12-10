@@ -133,7 +133,7 @@ footer p{margin:5px 0}
 </style></head><body>
 <header><div class="wrap">
 <div class="eyebrow">MONEY RADAR / DAILY · PROJECT LEVEL</div>
-<h1>每日赚钱热点确认说明 <span class="badge-mode">机器判定 · 本日未复核</span></h1>
+<h1>每日赚钱热点确认说明 <span class="badge-mode reviewed">DSH 已复核</span></h1>
 <div class="sub">落到具体项目层级：用 CLI 真实指标量化需求，逐日差分判断持续度，从回答正文找付费意向；机器只给可核查基线，可行性与是否可投入由 DSH 判定。</div>
 <div class="meta-row">
 <div class="meta-item">日期 · <b>2026-12-10</b></div>
@@ -141,7 +141,7 @@ footer p{margin:5px 0}
 <div class="meta-item">信号数 · <b>115</b></div>
 <div class="meta-item">具体项目 · <b>30</b></div>
 <div class="meta-item">趋势快照 · <b>29 天</b></div>
-<div class="meta-item">已判定项目 · <b>28</b></div>
+<div class="meta-item">已判定项目 · <b>30</b></div>
 <div class="meta-item">生成 · <b>2026-12-10T08:30:50</b></div>
 </div></div></header><div class="wrap">
 <section><h2><span class="num">1</span>数据概览</h2>
@@ -151,7 +151,7 @@ footer p{margin:5px 0}
 <div class="stat"><div class="v">3</div><div class="l">真需求</div></div>
 <div class="stat"><div class="v">7</div><div class="l">仅热度</div></div>
 <div class="stat"><div class="v">0</div><div class="l">无法确认</div></div>
-<div class="stat"><div class="v">28</div><div class="l">已判定项目</div></div>
+<div class="stat"><div class="v">30</div><div class="l">已判定项目</div></div>
 </div>
 <div class="card warn"><h3 style="margin-top:0">⚠️ 先看这个：数据口径与局限</h3><p style="margin-bottom:0">本报告只回答两件事：<b>今天有哪些具体方向/项目值得看</b>，以及<b>它们的需求是不是真的</b>。CLI 的 <code>*_7_days</code> 与 <code>pv_incr_rate</code> 实测全为 0，趋势由本地逐日快照差分得出；满 7 天前不判定持续需求。今日快照第 <b>29</b> 天。「是否可以投入」由 DSH 判定层给出，未判定时明确显示「待 DSH 判定」。</p></div>
 </section>
@@ -199,8 +199,8 @@ footer p{margin:5px 0}
 <div class="stats">
 <div class="stat"><div class="v">2</div><div class="l">今日首次出现</div></div>
 <div class="stat"><div class="v">28</div><div class="l">存量项目（只记增量）</div></div>
-<div class="stat"><div class="v">28</div><div class="l">已有 DSH 判定（含承继）</div></div>
-<div class="stat"><div class="v">2</div><div class="l">待 DSH 判定</div></div>
+<div class="stat"><div class="v">30</div><div class="l">已有 DSH 判定（含承继）</div></div>
+<div class="stat"><div class="v">0</div><div class="l">待 DSH 判定</div></div>
 </div>
 <h3>今日首次出现（2）</h3>
 <div class="dir"><div class="dir-head"><div>
@@ -226,7 +226,15 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>技术可行，但仅是免费 Ollama 的 Windows 桌面 GUI 薄壳（聊天/模型管理/历史/便携模式）；Ollama 官方桌面版已自带 GUI，LM Studio、Open WebUI、Jan、Chatbox 等免费成品密集，薄壳无产品壁垒与付费载体。</div>
+<div style="margin-top:6px"><b>理由：</b>GitHub 趋势新发现（592★ 经 API 核实，创建于 2026-12-09），但属免费 Ollama 的 GUI 薄壳，官方与众多免费客户端已占位，无付费/成交意向证据；星高≠赚钱，判 no。</div>
+<ul>
+<li>除非锁定官方与免费客户端未覆盖的垂直工作流且有付费客户</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-10T08:53:40 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/fiendpelicanmarch/OllamaDesktop" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -252,16 +260,24 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>概念新颖（用闲置 AI token 夜里把笔记想法跑成项目），但依赖 Claude Code/Codex 等第三方额度与 Agent CLI，本质是脚本编排实验，无独立产品壁垒与可持续付费载体。</div>
+<div style="margin-top:6px"><b>理由：</b>GitHub 趋势新发现（546★ 经 API 核实，创建于 2026-12-08），但为依赖他人 Agent 额度的实验性工具，无付费意向与明确商业缺口；星数待观察、星高≠赚钱，判 no。</div>
+<ul>
+<li>除非做成有付费意愿、且不依赖第三方额度的自动化产品</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-10T08:53:40 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/erkamyaman/sleepytoken" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <h3>存量项目 · 只记增量（28）</h3>
 <p class="hint">这些项目以前出现过，本次不重复出卡；「本次变化」列只列实质增量，显示「—」表示本次没有新变化。</p>
 <table><thead><tr><th>项目</th><th>首现 / 次数</th><th class="num">基线 首→今</th><th class="num">星数 首→今</th><th class="num">今日提及</th><th>DSH 判定</th><th>本次变化</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/xmake-io/xmake" target="_blank" rel="noopener">xmake</a> <span class="tag hi">★重点</span></td><td>2026-11-12 / 29</td><td class="num">65 → 75 (+10.0)</td><td class="num">1.2万 → 1.2万</td><td class="num">2</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-09</div></td><td>基线 +10.0、新增提及 2</td></tr>
-<tr><td><a href="https://github.com/liebridunin1973/meshmuse" target="_blank" rel="noopener">meshmuse</a> <span class="tag hi">★重点</span></td><td>2026-12-08 / 3</td><td class="num">41 → 43 (+1.2)</td><td class="num">402 → 1,416</td><td class="num">0</td><td><span class="tag mid">观察位</span><div style="font-size:11px;color:#64748b">承继自 2026-12-09</div></td><td>星数 +634</td></tr>
-<tr><td><a href="https://github.com/mrnote-ai/MRNote" target="_blank" rel="noopener">MRNote</a> <span class="tag hi">★重点</span></td><td>2026-12-09 / 2</td><td class="num">41 → 42 (+1.7)</td><td class="num">364 → 1,186</td><td class="num">0</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-09</div></td><td>星数 +822</td></tr>
-<tr><td><a href="https://github.com/DominikScholz/walzer" target="_blank" rel="noopener">walzer</a> <span class="tag hi">★重点</span></td><td>2026-12-09 / 2</td><td class="num">41 → 41 (+0.4)</td><td class="num">444 → 643</td><td class="num">0</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-09</div></td><td>星数 +199</td></tr>
+<tr><td><a href="https://github.com/xmake-io/xmake" target="_blank" rel="noopener">xmake</a> <span class="tag hi">★重点</span></td><td>2026-11-12 / 29</td><td class="num">65 → 75 (+10.0)</td><td class="num">1.2万 → 1.2万</td><td class="num">2</td><td><span class="tag red">不建议</span></td><td>基线 +10.0、新增提及 2</td></tr>
+<tr><td><a href="https://github.com/liebridunin1973/meshmuse" target="_blank" rel="noopener">meshmuse</a> <span class="tag hi">★重点</span></td><td>2026-12-08 / 3</td><td class="num">41 → 43 (+1.2)</td><td class="num">402 → 1,416</td><td class="num">0</td><td><span class="tag mid">观察位</span></td><td>星数 +634</td></tr>
+<tr><td><a href="https://github.com/mrnote-ai/MRNote" target="_blank" rel="noopener">MRNote</a> <span class="tag hi">★重点</span></td><td>2026-12-09 / 2</td><td class="num">41 → 42 (+1.7)</td><td class="num">364 → 1,186</td><td class="num">0</td><td><span class="tag red">不建议</span></td><td>星数 +822</td></tr>
+<tr><td><a href="https://github.com/DominikScholz/walzer" target="_blank" rel="noopener">walzer</a> <span class="tag hi">★重点</span></td><td>2026-12-09 / 2</td><td class="num">41 → 41 (+0.4)</td><td class="num">444 → 643</td><td class="num">0</td><td><span class="tag red">不建议</span></td><td>星数 +199</td></tr>
 <tr><td><a href="https://github.com/zeromicro/go-zero" target="_blank" rel="noopener">go-zero</a></td><td>2026-11-12 / 29</td><td class="num">65 → 65</td><td class="num">3.3万 → 3.3万</td><td class="num">0</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-09</div></td><td>—</td></tr>
 <tr><td><a href="https://github.com/monkeyWie/gopeed" target="_blank" rel="noopener">gopeed</a></td><td>2026-11-12 / 29</td><td class="num">65 → 65</td><td class="num">2.8万 → 2.8万</td><td class="num">0</td><td><span class="tag mid">观察位</span><div style="font-size:11px;color:#64748b">承继自 2026-12-09</div></td><td>—</td></tr>
 <tr><td><a href="https://github.com/NawfalMotii79/PLFM_RADAR" target="_blank" rel="noopener">PLFM_RADAR</a></td><td>2026-11-12 / 29</td><td class="num">65 → 65</td><td class="num">2.7万 → 2.7万</td><td class="num">0</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-09</div></td><td>—</td></tr>
@@ -319,11 +335,10 @@ footer p{margin:5px 0}
 </div>
 <div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
 <div class="verdict">不建议投入</div>
-<div><b>可行性：</b>构建工具，用户是 C/C++ 开发者，替代 CMake 的痛点真实，但替代品完全免费且已成熟（12,292★ + 长期维护）；付费只存在于企业级支持合同，个人接不到。时间成本极高、获客为零。</div>
-<div style="margin-top:6px"><b>理由：</b>维持 11-21 判定：典型『星数高≠赚钱』（第 6 条）。机器基线给的 64.6 分只反映热度，不反映可交易性。</div>
-<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-11-22T08:49:52 · DSH 会话基于当日快照</div>
+<div><b>可行性：</b>构建工具，用户是 C/C++ 开发者，替代 CMake 的痛点真实，但免费替代品成熟且完备（12,292★ 长期维护）；付费只存在于企业级支持合同，个人接不到，时间成本极高、获客为零。</div>
+<div style="margin-top:6px"><b>理由：</b>存量项目，今日仅机器基线 +10、知乎新增提及 2 条，无产品/商业实质变化，也无付费意向；典型『星数高≠赚钱』，维持 no。</div>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-10T08:53:38 · DSH 会话基于当日快照</div>
 </div>
-<div style="margin-top:8px;font-size:11.5px;color:#64748b">判定承继自 2026-12-09（存量项目以首次/上次判定为准，不重复判定）</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://www.zhihu.com/api/v4/answers/2076173699" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -352,15 +367,14 @@ footer p{margin:5px 0}
 <div class="dsh watch"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
 <div class="verdict">观察位 · 暂不投入</div>
 <div><b>可行性：</b>技术可行：Blender MCP 桥接 + AI 生成物体/材质/灯光，路径清晰；变现不现实：BlenderMCP 等免费桥接已占位，Blender 官方在补 AI，无付费意向。</div>
-<div style="margin-top:6px"><b>理由：</b>存量项目，本次仅星数 +380（402→782★，API 核实），无新增付费意向或真实使用证据；MCP/Blender 免费竞品多，星数增长不构成投入理由，维持 watch。</div>
+<div style="margin-top:6px"><b>理由：</b>存量项目，星数 782→1,416（+634，API 核实）仅热度增长，无新增付费意向或真实使用/留存证据；MCP/Blender 免费竞品多，星数增长不构成投入理由，维持 watch。</div>
 <ul>
 <li>星数与下载/issue/留存同步增长且非刷量</li>
 <li>出现付费插件/工作室定制/资产管线采购意向</li>
 <li>与 BlenderMCP 等免费方案形成可核实差异</li>
 </ul>
-<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-09T08:53:09 · DSH 会话基于当日快照</div>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-10T08:53:39 · DSH 会话基于当日快照</div>
 </div>
-<div style="margin-top:8px;font-size:11.5px;color:#64748b">判定承继自 2026-12-09（存量项目以首次/上次判定为准，不重复判定）</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/liebridunin1973/meshmuse" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -389,13 +403,12 @@ footer p{margin:5px 0}
 <div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
 <div class="verdict">不建议投入</div>
 <div><b>可行性：</b>技术可行但赛道极红：AI 工作台要正面对标 Notion/Miro/Office/WPS，Electron+CRDT 工程量大；变现不现实：巨头云集、获客成本极高，纯开源无付费意向。</div>
-<div style="margin-top:6px"><b>理由：</b>GitHub 趋势新发现（364★ 经 API 核实，创建于 2026-12-02），但正面硬刚 Notion/Office 等巨头，红海且资金密集，无付费意向证据；星高≠赚钱，判 no。</div>
+<div style="margin-top:6px"><b>理由：</b>存量项目，星数 364→1,186（+822，API 核实）仅热度增长，仍正面硬刚 Notion/Office 等巨头、红海且资金密集，无付费意向证据；星高≠赚钱，维持 no。</div>
 <ul>
 <li>除非找到巨头未覆盖的细分场景并有明确付费客户</li>
 </ul>
-<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-09T08:53:11 · DSH 会话基于当日快照</div>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-10T08:53:39 · DSH 会话基于当日快照</div>
 </div>
-<div style="margin-top:8px;font-size:11.5px;color:#64748b">判定承继自 2026-12-09（存量项目以首次/上次判定为准，不重复判定）</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/mrnote-ai/MRNote" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 </section>
@@ -480,11 +493,14 @@ footer p{margin:5px 0}
 <li>星数高 ≠ 赚钱；一年才等到第一个付费用户是真实存在的情况</li>
 </ul></div></section>
 <section><h2><span class="num">8</span>DSH 复核说明</h2>
-<div class="card">本日未进行 DSH 复核（GUI 会话未在线或复核层尚未启用）。以上项目均为<b>机器基线 + 待 DSH 判定</b>，不含可行性与投入建议，请勿直接当作决策依据。</div>
+<div class="card good">
+<p style="font-size:12px;color:#059669;margin-bottom:8px">复核时间 2026-12-10T08:53:40 · DSH 会话基于当日快照人工判断</p>
+<p>DSH 已对具体项目给出可行性判定，详见各项目判定块。</p>
+</div>
 </section>
 <footer>
 <p><b>免责声明</b>：本报告仅作自动化研究与信息整理，不构成投资、副业、创业或任何商业决策建议；数据为平台公开指标的瞬时快照，可能随时间变化，且不保证完整准确。</p>
-<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>机器判定（本日未复核）</b>。</p>
+<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>已复核</b>。</p>
 <p>数据日期 2026-12-10 · 生成于 2026-12-10T08:30:50 · 数据源 知乎 / GitHub 趋势 · 低频调用、不绕过平台风控。</p>
 </footer>
 </div></body></html>
