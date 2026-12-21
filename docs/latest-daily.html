@@ -133,7 +133,7 @@ footer p{margin:5px 0}
 </style></head><body>
 <header><div class="wrap">
 <div class="eyebrow">MONEY RADAR / DAILY · PROJECT LEVEL</div>
-<h1>每日赚钱热点确认说明 <span class="badge-mode">机器判定 · 本日未复核</span></h1>
+<h1>每日赚钱热点确认说明 <span class="badge-mode reviewed">DSH 已复核</span></h1>
 <div class="sub">落到具体项目层级：用 CLI 真实指标量化需求，逐日差分判断持续度，从回答正文找付费意向；机器只给可核查基线，可行性与是否可投入由 DSH 判定。</div>
 <div class="meta-row">
 <div class="meta-item">日期 · <b>2026-12-21</b></div>
@@ -141,7 +141,7 @@ footer p{margin:5px 0}
 <div class="meta-item">信号数 · <b>116</b></div>
 <div class="meta-item">具体项目 · <b>58</b></div>
 <div class="meta-item">趋势快照 · <b>40 天</b></div>
-<div class="meta-item">已判定项目 · <b>54</b></div>
+<div class="meta-item">已判定项目 · <b>58</b></div>
 <div class="meta-item">生成 · <b>2026-12-21T08:30:53</b></div>
 </div></div></header><div class="wrap">
 <section><h2><span class="num">1</span>数据概览</h2>
@@ -151,7 +151,7 @@ footer p{margin:5px 0}
 <div class="stat"><div class="v">2</div><div class="l">真需求</div></div>
 <div class="stat"><div class="v">7</div><div class="l">仅热度</div></div>
 <div class="stat"><div class="v">1</div><div class="l">无法确认</div></div>
-<div class="stat"><div class="v">54</div><div class="l">已判定项目</div></div>
+<div class="stat"><div class="v">58</div><div class="l">已判定项目</div></div>
 </div>
 <div class="card warn"><h3 style="margin-top:0">⚠️ 先看这个：数据口径与局限</h3><p style="margin-bottom:0">本报告只回答两件事：<b>今天有哪些具体方向/项目值得看</b>，以及<b>它们的需求是不是真的</b>。CLI 的 <code>*_7_days</code> 与 <code>pv_incr_rate</code> 实测全为 0，趋势由本地逐日快照差分得出；满 7 天前不判定持续需求。今日快照第 <b>40</b> 天。「是否可以投入」由 DSH 判定层给出，未判定时明确显示「待 DSH 判定」。</p></div>
 </section>
@@ -202,8 +202,8 @@ footer p{margin:5px 0}
 <div class="stats">
 <div class="stat"><div class="v">2</div><div class="l">今日首次出现</div></div>
 <div class="stat"><div class="v">56</div><div class="l">存量项目（只记增量）</div></div>
-<div class="stat"><div class="v">54</div><div class="l">已有 DSH 判定（含承继）</div></div>
-<div class="stat"><div class="v">4</div><div class="l">待 DSH 判定</div></div>
+<div class="stat"><div class="v">58</div><div class="l">已有 DSH 判定（含承继）</div></div>
+<div class="stat"><div class="v">0</div><div class="l">待 DSH 判定</div></div>
 </div>
 <h3>今日首次出现（2）</h3>
 <div class="dir"><div class="dir-head"><div>
@@ -230,7 +230,16 @@ footer p{margin:5px 0}
 <li>✅ 出现付费意向词：付费</li>
 <li>⚠ 星数未核实（今日新发现项目，尚未经 GitHub API 校验）</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>技术可行但已无差异化空间：单人用现成 LLM API + 简历解析 + RAG 可在 2-4 周做出演示版；而原项目本身是 Spring Boot 4.1 / Java 25 / Spring AI 2.0 / React / PostgreSQL+pgvector / Redis / RustFS 的全栈免费开源 AI 面试平台（简历分析、模拟面试、语音面试、知识库 RAG），2026-01 建仓、825 fork，作者为 JavaGuide（Snailclimb）；GitHub API 人工查询约 3,616★。新人再做一个同类既无差异也卖不动，且无任何付费客户线索。</div>
+<div style="margin-top:6px"><b>理由：</b>不投入。星数待核实（快照 verified_stars=false；人工查 API 约 3,616★，仅作事实记录）。今日新发现，知乎仅 1 条回答提及、赞同 2，命中『付费』一词但无采购/成交语境；来自『一个人能做出什么开源项目』的展示类回答，不是付费需求。AI 面试/简历诊断赛道免费替代多（本项目自身开源免费、牛客等平台），属于个人作品/展示，不属于『商业软件阉割补全』或『在线工具做不了的本地批处理』两类可变现缺口（audit_notes 第 5 条）；高星≠赚钱（第 6 条）。</div>
+<ul>
+<li>不做通用 AI 面试/简历诊断工具：免费开源竞品已占位，且无付费意愿证据。</li>
+<li>除非出现 B 端招聘方/培训机构的明确采购需求（有预算、有验收口径、可私有化部署），再重新评估。</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-21T08:47:14 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://www.zhihu.com/api/v4/answers/2117981634830012680" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -256,13 +265,22 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>技术实现轻：把第三方 Folkbench 的实测数据（降智监控、数据安全榜）与各中转站报价整理成 19 个型号、29 家中转站的每日推荐榜，单人一周内可做出站点；但核心数据依赖 Folkbench 与中转站自报，个人做没有数据壁垒。</div>
+<div style="margin-top:6px"><b>理由：</b>不投入。GitHub 趋势源（452★ 已核实，2026-12-14 建仓，官网 getcheapai.dev），无知乎付费/成交意向证据。本体是 AI 中转站测评/推荐导航站，与昨日已判 no 的 lowb 同属灰色 AI 中转/卡网赛道——变现只能靠给中转站导流拿佣金，而中转站是灰色转售链路，合规与信任风险高，用户端难以直接收费；不是『商业软件阉割补全』或『本地批处理』缺口（audit_notes 第 5 条），星数 7 天冲高不代表有付费需求（第 6 条）。</div>
+<ul>
+<li>不追 AI 中转站测评/导航站：lowb 已占位，且同属灰色链路。</li>
+<li>除非有正规云厂商/模型代理商愿为『线路实测与可用率数据』付费并有合规授权，否则不做。</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-21T08:47:15 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/getcheap-dev/get-cheap-ai" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <h3>存量项目 · 只记增量（56）</h3>
 <p class="hint">这些项目以前出现过，本次不重复出卡；「本次变化」列只列实质增量，显示「—」表示本次没有新变化。</p>
 <table><thead><tr><th>项目</th><th>首现 / 次数</th><th class="num">基线 首→今</th><th class="num">星数 首→今</th><th class="num">今日提及</th><th>DSH 判定</th><th>本次变化</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/xuliang2024/lowb" target="_blank" rel="noopener">lowb</a> <span class="tag hi">★重点</span></td><td>2026-12-19 / 3</td><td class="num">41 → 42 (+0.3)</td><td class="num">519 → 849</td><td class="num">0</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-20</div></td><td>星数 +136</td></tr>
+<tr><td><a href="https://github.com/xuliang2024/lowb" target="_blank" rel="noopener">lowb</a> <span class="tag hi">★重点</span></td><td>2026-12-19 / 3</td><td class="num">41 → 42 (+0.3)</td><td class="num">519 → 849</td><td class="num">0</td><td><span class="tag red">不建议</span></td><td>星数 +136</td></tr>
 <tr><td><a href="https://github.com/zeromicro/go-zero" target="_blank" rel="noopener">go-zero</a></td><td>2026-11-12 / 40</td><td class="num">65 → 65</td><td class="num">3.3万 → 3.3万</td><td class="num">1</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-20</div></td><td>—</td></tr>
 <tr><td><a href="https://github.com/monkeyWie/gopeed" target="_blank" rel="noopener">gopeed</a></td><td>2026-11-12 / 40</td><td class="num">65 → 65</td><td class="num">2.8万 → 2.8万</td><td class="num">0</td><td><span class="tag mid">观察位</span><div style="font-size:11px;color:#64748b">承继自 2026-12-20</div></td><td>—</td></tr>
 <tr><td><a href="https://github.com/NawfalMotii79/PLFM_RADAR" target="_blank" rel="noopener">PLFM_RADAR</a></td><td>2026-11-12 / 40</td><td class="num">65 → 65</td><td class="num">2.7万 → 2.7万</td><td class="num">0</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-20</div></td><td>—</td></tr>
@@ -298,8 +316,8 @@ footer p{margin:5px 0}
 <tr><td><a href="https://github.com/ayaka-notes/ayakaleaf-pro-playground" target="_blank" rel="noopener">ayakaleaf-pro-playground</a></td><td>2026-11-25 / 13</td><td class="num">55 → 55</td><td class="num">—</td><td class="num">1</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-20</div></td><td>—</td></tr>
 <tr><td><a href="https://github.com/pgsty/pigsty" target="_blank" rel="noopener">pigsty</a></td><td>2026-11-12 / 40</td><td class="num">52 → 52</td><td class="num">5,917 → 5,917</td><td class="num">0</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-20</div></td><td>—</td></tr>
 <tr><td><a href="https://github.com/microsoft/PowerToys" target="_blank" rel="noopener">PowerToys</a></td><td>2026-11-21 / 22</td><td class="num">50 → 50</td><td class="num">—</td><td class="num">2</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-17</div></td><td>—</td></tr>
-<tr><td><a href="https://github.com/kamranahmedse/developer-roadmap" target="_blank" rel="noopener">developer-roadmap</a></td><td>2026-12-16 / 2</td><td class="num">50 → 50</td><td class="num">—</td><td class="num">2</td><td><span class="tag lo">待 DSH 判定</span></td><td>—</td></tr>
-<tr><td><a href="https://github.com/ventoy/ventoy" target="_blank" rel="noopener">ventoy</a></td><td>2026-12-16 / 2</td><td class="num">50 → 50</td><td class="num">—</td><td class="num">2</td><td><span class="tag lo">待 DSH 判定</span></td><td>—</td></tr>
+<tr><td><a href="https://github.com/kamranahmedse/developer-roadmap" target="_blank" rel="noopener">developer-roadmap</a></td><td>2026-12-16 / 2</td><td class="num">50 → 50</td><td class="num">—</td><td class="num">2</td><td><span class="tag red">不建议</span></td><td>—</td></tr>
+<tr><td><a href="https://github.com/ventoy/ventoy" target="_blank" rel="noopener">ventoy</a></td><td>2026-12-16 / 2</td><td class="num">50 → 50</td><td class="num">—</td><td class="num">2</td><td><span class="tag red">不建议</span></td><td>—</td></tr>
 <tr><td><a href="https://github.com/open-spaced-repetition/fsrs4anki" target="_blank" rel="noopener">fsrs4anki</a></td><td>2026-11-12 / 40</td><td class="num">48 → 48</td><td class="num">4,128 → 4,128</td><td class="num">0</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-20</div></td><td>—</td></tr>
 <tr><td><a href="https://github.com/huajian-pro/resume-design" target="_blank" rel="noopener">猫步简历</a></td><td>2026-11-12 / 40</td><td class="num">48 → 48</td><td class="num">4,110 → 4,110</td><td class="num">1</td><td><span class="tag mid">观察位</span><div style="font-size:11px;color:#64748b">承继自 2026-12-20</div></td><td>—</td></tr>
 </tbody></table>
@@ -330,14 +348,14 @@ footer p{margin:5px 0}
 </ul></div>
 <div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
 <div class="verdict">不建议投入</div>
-<div><b>可行性：</b>技术层面可行但重：抓取 1,400+ 卡网/发卡站、170+ API 中转站（39,500+ 商品）并维护 90 天价格历史，需持续爬虫与反爬对抗，站点改版/封 IP 即断供，单人长期维护成本高。买家是找便宜 AI 账号的灰色需求，并非有预算的付费主体；无知乎付费意向证据。商业模型只能靠卡网联盟/导流，收入依附灰色转售链路，平台 ToS、支付与合规风险高，价格雷达本身难以向 C 端收费。</div>
-<div style="margin-top:6px"><b>理由：</b>GitHub 趋势项目（713★，API 核实，2026-12-16 建仓），仅星数 +194 的热度增长；无知乎付费/成交意向词，也不属于『商业软件阉割补全』或『本地批处理』两类可变现缺口（audit_notes 第 5 条）。本体是灰色卡网/API 中转比价监控，变现依赖给灰色卖家导流，获客与合规都不可靠；低价 AI 账号市场本身受大厂打击。星高≠赚钱（第 6 条），不投入。</div>
+<div><b>可行性：</b>同上次判定：技术可行但重——维护 1,400+ 卡网/发卡站、170+ API 中转站的抓取、反爬、站点改版对抗和 90 天价格历史，单人长期运维成本高，数据源随时断供；买家是找便宜 AI 账号的灰色需求，并非有预算的付费主体。</div>
+<div style="margin-top:6px"><b>理由：</b>维持不投入。今日实质变化仅为星数 +136（713→849★，API 核实，2026-12-16 建仓，appearances 3），仍是纯热度增长，无知乎付费/成交意向词、无新增企业采购线索。本体仍是灰色卡网与 API 中转比价监控，变现依赖给灰色卖家导流，平台 ToS 与合规风险高；既不属于『商业软件阉割补全』也不属于『本地批处理』缺口（audit_notes 第 5 条），高星≠赚钱（第 6 条）。</div>
 <ul>
-<li>除非能证明有正规经销商/云厂商愿为『价格与可用率监测数据』付费，并有合规授权，否则不做</li>
+<li>维持上次条件：除非能证明有正规经销商/云厂商愿为『价格与可用率监测数据』付费并有合规授权，否则不做。</li>
+<li>星数继续上涨不构成改判理由；只有出现真实付费客户、合规授权或商业合同才重新评估。</li>
 </ul>
-<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-20T08:45:41 · DSH 会话基于当日快照</div>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-21T08:47:15 · DSH 会话基于当日快照</div>
 </div>
-<div style="margin-top:8px;font-size:11.5px;color:#64748b">判定承继自 2026-12-20（存量项目以首次/上次判定为准，不重复判定）</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/xuliang2024/lowb" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 </section>
@@ -422,11 +440,14 @@ footer p{margin:5px 0}
 <li>星数高 ≠ 赚钱；一年才等到第一个付费用户是真实存在的情况</li>
 </ul></div></section>
 <section><h2><span class="num">8</span>DSH 复核说明</h2>
-<div class="card">本日未进行 DSH 复核（GUI 会话未在线或复核层尚未启用）。以上项目均为<b>机器基线 + 待 DSH 判定</b>，不含可行性与投入建议，请勿直接当作决策依据。</div>
+<div class="card good">
+<p style="font-size:12px;color:#059669;margin-bottom:8px">复核时间 2026-12-21T08:47:15 · DSH 会话基于当日快照人工判断</p>
+<p>DSH 已对具体项目给出可行性判定，详见各项目判定块。</p>
+</div>
 </section>
 <footer>
 <p><b>免责声明</b>：本报告仅作自动化研究与信息整理，不构成投资、副业、创业或任何商业决策建议；数据为平台公开指标的瞬时快照，可能随时间变化，且不保证完整准确。</p>
-<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>机器判定（本日未复核）</b>。</p>
+<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>已复核</b>。</p>
 <p>数据日期 2026-12-21 · 生成于 2026-12-21T08:30:53 · 数据源 知乎 / GitHub 趋势 · 低频调用、不绕过平台风控。</p>
 </footer>
 </div></body></html>
