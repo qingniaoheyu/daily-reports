@@ -133,7 +133,7 @@ footer p{margin:5px 0}
 </style></head><body>
 <header><div class="wrap">
 <div class="eyebrow">MONEY RADAR / DAILY · PROJECT LEVEL</div>
-<h1>每日赚钱热点确认说明 <span class="badge-mode">机器判定 · 本日未复核</span></h1>
+<h1>每日赚钱热点确认说明 <span class="badge-mode reviewed">DSH 已复核</span></h1>
 <div class="sub">落到具体项目层级：用 CLI 真实指标量化需求，逐日差分判断持续度，从回答正文找付费意向；机器只给可核查基线，可行性与是否可投入由 DSH 判定。</div>
 <div class="meta-row">
 <div class="meta-item">日期 · <b>2026-12-23</b></div>
@@ -141,7 +141,7 @@ footer p{margin:5px 0}
 <div class="meta-item">信号数 · <b>119</b></div>
 <div class="meta-item">具体项目 · <b>49</b></div>
 <div class="meta-item">趋势快照 · <b>42 天</b></div>
-<div class="meta-item">已判定项目 · <b>46</b></div>
+<div class="meta-item">已判定项目 · <b>49</b></div>
 <div class="meta-item">生成 · <b>2026-12-23T08:30:54</b></div>
 </div></div></header><div class="wrap">
 <section><h2><span class="num">1</span>数据概览</h2>
@@ -151,7 +151,7 @@ footer p{margin:5px 0}
 <div class="stat"><div class="v">4</div><div class="l">真需求</div></div>
 <div class="stat"><div class="v">5</div><div class="l">仅热度</div></div>
 <div class="stat"><div class="v">0</div><div class="l">无法确认</div></div>
-<div class="stat"><div class="v">46</div><div class="l">已判定项目</div></div>
+<div class="stat"><div class="v">49</div><div class="l">已判定项目</div></div>
 </div>
 <div class="card warn"><h3 style="margin-top:0">⚠️ 先看这个：数据口径与局限</h3><p style="margin-bottom:0">本报告只回答两件事：<b>今天有哪些具体方向/项目值得看</b>，以及<b>它们的需求是不是真的</b>。CLI 的 <code>*_7_days</code> 与 <code>pv_incr_rate</code> 实测全为 0，趋势由本地逐日快照差分得出；满 7 天前不判定持续需求。今日快照第 <b>42</b> 天。「是否可以投入」由 DSH 判定层给出，未判定时明确显示「待 DSH 判定」。</p></div>
 </section>
@@ -196,8 +196,8 @@ footer p{margin:5px 0}
 <div class="stats">
 <div class="stat"><div class="v">3</div><div class="l">今日首次出现</div></div>
 <div class="stat"><div class="v">46</div><div class="l">存量项目（只记增量）</div></div>
-<div class="stat"><div class="v">46</div><div class="l">已有 DSH 判定（含承继）</div></div>
-<div class="stat"><div class="v">3</div><div class="l">待 DSH 判定</div></div>
+<div class="stat"><div class="v">49</div><div class="l">已有 DSH 判定（含承继）</div></div>
+<div class="stat"><div class="v">0</div><div class="l">待 DSH 判定</div></div>
 </div>
 <h3>今日首次出现（3）</h3>
 <div class="dir"><div class="dir-head"><div>
@@ -224,7 +224,16 @@ footer p{margin:5px 0}
 <li>✅ 出现付费意向词：多少钱、收费、付费</li>
 <li>⚠ 星数未核实（今日新发现项目，尚未经 GitHub API 校验）</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>技术可行但属重系统层企业项目：项目是 2020 年建仓、Apache-2.0 的夜莺监控（Nightingale），做指标/日志/数据库自托管告警与可观测性，依赖 Prometheus/VictoriaMetrics/ClickHouse 等生态和长期工程积累；作者在今日知乎回答里自述『尝试过各种养家糊口的方式』『如果是兼职，就不要想着直接从开源项目里赚多少钱，很难赚到』。个人很难靠二开做出可售卖版本，获客要面向企业 SRE，需要销售/交付/信创适配能力。</div>
+<div style="margin-top:6px"><b>理由：</b>不投入。星数待核实（快照 verified_stars=false、stars=None；本次人工 GitHub API 查得约 13,597★、1,819 fork，仅作事实记录）。今日首次出现仅来自知乎「开源项目都有哪些盈利模式」下一个作者自述回答（赞同 51），命中『多少钱/收费/付费』是在讨论开源变现难，不是采购/付费意向；项目背后有商业化公司（快猫星云）和同生态竞品，属于成熟企业级基础设施，不是个人开发者可切入的付费缺口（audit_notes 第 6 条）。</div>
+<ul>
+<li>不做企业级监控/告警平台或其二开：需要企业销售与交付能力，夜莺已有商业公司运营。</li>
+<li>除非出现可复制的垂直插件且有明确 B 端付费客户，否则不投入。</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-23T08:49:05 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://www.zhihu.com/api/v4/answers/1920767021982909327" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -250,7 +259,16 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">不建议投入</div>
+<div><b>可行性：</b>技术可行但很难独立变现：上海创智学院（SII）MassLab 的世界模型统一评测工具包（视觉理解、视频生成、交互式世界响应、机器人控制），2026-12-08 建仓、Apache-2.0、Python，需要 GPU 评测管线与模型权重适配；个人做同类没有数据/算力/学术公信力壁垒，卖给实验室需要论文背书和项目制交付。</div>
+<div style="margin-top:6px"><b>理由：</b>不投入。GitHub 趋势源（564★ API 核实，建仓 2026-12-08），无知乎付费/成交意向证据。本体是研究机构开源的评测基准/工具链，竞品为 WorldArena、WorldRoamBench 等同样免费的学术评测项目，属 B 端研究/咨询需求而非个人可售卖产品；fork 仅 18、无 issue，看不出付费或商业需求，既不属于『商业软件阉割补全』也不属于『本地批处理』缺口（audit_notes 第 5 条），星数≠赚钱（第 6 条）。</div>
+<ul>
+<li>不追世界模型评测/学术 benchmark：机构免费占位，个人无公信力壁垒。</li>
+<li>除非有具身智能/视频生成公司愿为私有化评测服务付费（预算 + 验收合同），再重新评估。</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-23T08:49:05 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/MassLab-SII/WorldAAKit" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -276,14 +294,23 @@ footer p{margin:5px 0}
 <li>✅ 来源：GitHub 趋势（近 3 周新起量仓库，非知乎信号）</li>
 <li>⚠ 未发现明确付费/成交意向词</li>
 </ul></div>
-<div class="dsh pending"><div class="dh">DSH 判定 · 可行性与是否可投入</div><div class="verdict">待 DSH 判定</div><div>本项仅有机器可核查基线（星数/竞品/证据/红旗），<strong>尚未经 DSH 会话分析可行性与投入建议</strong>。请勿把机器基线当作「可以投入」的结论。</div></div>
+<div class="dsh watch"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
+<div class="verdict">观察位 · 暂不投入</div>
+<div><b>可行性：</b>技术可行但产品边界不稳：Python 写的 agent-IDE，编排 Claude Code、Codex、Grok 等订阅型 Agent 的并行会话与终端，带移动端舰队视图；单人 2-4 周可复刻核心。难点不在代码，而在依赖第三方个人订阅：多 bot 并行共用订阅有平台 ToS 与限流/封号风险；本体 2026-12-18 建仓、license NOASSERTION、单人作者。作为工具类产品存在付费可能（面向多 Agent 重度用户的托管/团队版），但目前无定价与付费证据。</div>
+<div style="margin-top:6px"><b>理由：</b>仅观察（watch），不投入。GitHub 趋势源（513★ API 核实，2026-12-18 建仓、8 fork，5 天内起量），无任何知乎付费意向证据。方向（多 coding agent 并发编排）是当前真实热度，但竞品/替代密集（官方 Claude Code/Codex 本身在加多会话与云端能力，开源侧 AgentFleet/fleetlens 等同类涌现），且它依赖『用自己的订阅跑一队 bot』，ToS/封号与订阅政策风险与昨日判 no 的 lowb 类似；不属于『商业软件阉割补全』或『本地批处理』两类稳健缺口（audit_notes 第 5 条）。仅 5 天数据、星数增长快，保留 2-4 周观察，不投入。</div>
+<ul>
+<li>观察 2-4 周：是否出现明确付费意向/企业使用案例、是否有合规可持续的授权模式（不依赖共享个人订阅），以及 issue/PR 活跃度与留存。</li>
+<li>若仅靠个人订阅薅平台或星数继续上涨，仍维持 no；只有出现合规商业授权 + 真实付费客户才升级。</li>
+</ul>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-23T08:49:06 · DSH 会话基于当日快照</div>
+</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/khang99kl/orca" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <h3>存量项目 · 只记增量（46）</h3>
 <p class="hint">这些项目以前出现过，本次不重复出卡；「本次变化」列只列实质增量，显示「—」表示本次没有新变化。</p>
 <table><thead><tr><th>项目</th><th>首现 / 次数</th><th class="num">基线 首→今</th><th class="num">星数 首→今</th><th class="num">今日提及</th><th>DSH 判定</th><th>本次变化</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/excalidraw/excalidraw" target="_blank" rel="noopener">excalidraw</a> <span class="tag hi">★重点</span></td><td>2026-12-09 / 12</td><td class="num">65 → 55 (-10.0)</td><td class="num">—</td><td class="num">1</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-22</div></td><td>基线 -10.0</td></tr>
-<tr><td><a href="https://github.com/xuliang2024/lowb" target="_blank" rel="noopener">lowb</a> <span class="tag hi">★重点</span></td><td>2026-12-19 / 5</td><td class="num">41 → 42 (+0.2)</td><td class="num">519 → 1,015</td><td class="num">0</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-22</div></td><td>星数 +138</td></tr>
+<tr><td><a href="https://github.com/excalidraw/excalidraw" target="_blank" rel="noopener">excalidraw</a> <span class="tag hi">★重点</span></td><td>2026-12-09 / 12</td><td class="num">65 → 55 (-10.0)</td><td class="num">—</td><td class="num">1</td><td><span class="tag red">不建议</span></td><td>基线 -10.0</td></tr>
+<tr><td><a href="https://github.com/xuliang2024/lowb" target="_blank" rel="noopener">lowb</a> <span class="tag hi">★重点</span></td><td>2026-12-19 / 5</td><td class="num">41 → 42 (+0.2)</td><td class="num">519 → 1,015</td><td class="num">0</td><td><span class="tag red">不建议</span></td><td>星数 +138</td></tr>
 <tr><td><a href="https://github.com/zeromicro/go-zero" target="_blank" rel="noopener">go-zero</a></td><td>2026-11-12 / 42</td><td class="num">65 → 65</td><td class="num">3.3万 → 3.3万</td><td class="num">1</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-22</div></td><td>—</td></tr>
 <tr><td><a href="https://github.com/monkeyWie/gopeed" target="_blank" rel="noopener">gopeed</a></td><td>2026-11-12 / 42</td><td class="num">65 → 65</td><td class="num">2.8万 → 2.8万</td><td class="num">0</td><td><span class="tag mid">观察位</span><div style="font-size:11px;color:#64748b">承继自 2026-12-22</div></td><td>—</td></tr>
 <tr><td><a href="https://github.com/NawfalMotii79/PLFM_RADAR" target="_blank" rel="noopener">PLFM_RADAR</a></td><td>2026-11-12 / 42</td><td class="num">65 → 65</td><td class="num">2.7万 → 2.7万</td><td class="num">0</td><td><span class="tag red">不建议</span><div style="font-size:11px;color:#64748b">承继自 2026-12-22</div></td><td>—</td></tr>
@@ -351,14 +378,13 @@ footer p{margin:5px 0}
 </ul></div>
 <div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
 <div class="verdict">不建议投入</div>
-<div><b>可行性：</b>技术可行但无变现点：成熟开源手绘白板，官方已有 Excalidraw+ 付费版，免费功能够用，二开空间被官方覆盖。</div>
-<div style="margin-top:6px"><b>理由：</b>来自『推荐20款开源软件』清单文，星数待核实（今日新发现、未经 GitHub API 校验）；头部免费白板且官方有付费产品，无留给个人开发者的付费缺口判 no。</div>
+<div><b>可行性：</b>技术可行但无变现点：成熟开源手绘白板（2020 年建仓、MIT），官方已有 Excalidraw+ 付费版，免费功能够用，二开空间被官方覆盖；个人做插件/模板可以但难以形成持续付费。</div>
+<div style="margin-top:6px"><b>理由：</b>维持不投入。今日实质变化只是基线 -10（65→55，提及 -1），来自『推荐20款开源软件』清单文的顺带提及，是热度回落而非需求变化；星数待核实（快照 verified_stars=false、stars=None；API 复核约 137,889★，仅作事实记录）。头部免费白板且官方有付费产品，无留给个人开发者的付费缺口，判定不变。</div>
 <ul>
-<li>除非找到官方产品未覆盖的垂直协作场景并有付费客户</li>
+<li>除非找到官方产品未覆盖的垂直协作场景并有付费客户。</li>
 </ul>
-<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-09T08:53:02 · DSH 会话基于当日快照</div>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-23T08:49:06 · DSH 会话基于当日快照</div>
 </div>
-<div style="margin-top:8px;font-size:11.5px;color:#64748b">判定承继自 2026-12-22（存量项目以首次/上次判定为准，不重复判定）</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://www.zhihu.com/api/v4/answers/3337601763" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 <div class="dir"><div class="dir-head"><div>
@@ -387,14 +413,13 @@ footer p{margin:5px 0}
 <div class="dsh no"><div class="dh">DSH 判定 · 可行性与是否可投入</div>
 <div class="verdict">不建议投入</div>
 <div><b>可行性：</b>同上次判定：技术可行但重——维护 1,400+ 卡网/发卡站、170+ API 中转站的抓取、反爬、站点改版对抗和 90 天价格历史，单人长期运维成本高，数据源随时断供；买家是找便宜 AI 账号的灰色需求，并非有预算的付费主体。</div>
-<div style="margin-top:6px"><b>理由：</b>维持不投入。今日实质变化仅为星数 +136（713→849★，API 核实，2026-12-16 建仓，appearances 3），仍是纯热度增长，无知乎付费/成交意向词、无新增企业采购线索。本体仍是灰色卡网与 API 中转比价监控，变现依赖给灰色卖家导流，平台 ToS 与合规风险高；既不属于『商业软件阉割补全』也不属于『本地批处理』缺口（audit_notes 第 5 条），高星≠赚钱（第 6 条）。</div>
+<div style="margin-top:6px"><b>理由：</b>维持不投入。今日实质变化仅为星数 +138（877→1015★，API 复核 1,016★，建仓 2026-12-16，appearances 5），仍是纯热度增长，无知乎付费/成交意向词、无新增企业采购线索；fork 120 更像被拿去做二级站点/镜像，不改变变现依赖灰色链路的事实。本体仍是灰色卡网与 API 中转比价监控，变现依赖给灰色卖家导流，平台 ToS 与合规风险高；既不属于『商业软件阉割补全』也不属于『本地批处理』缺口（audit_notes 第 5 条），高星≠赚钱（第 6 条）。</div>
 <ul>
 <li>维持上次条件：除非能证明有正规经销商/云厂商愿为『价格与可用率监测数据』付费并有合规授权，否则不做。</li>
 <li>星数继续上涨不构成改判理由；只有出现真实付费客户、合规授权或商业合同才重新评估。</li>
 </ul>
-<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-21T08:47:15 · DSH 会话基于当日快照</div>
+<div style="margin-top:8px;font-size:11.5px;opacity:.75">判定时间 2026-12-23T08:49:06 · DSH 会话基于当日快照</div>
 </div>
-<div style="margin-top:8px;font-size:11.5px;color:#64748b">判定承继自 2026-12-22（存量项目以首次/上次判定为准，不重复判定）</div>
 <div style="margin-top:10px;font-size:12.5px"><a href="https://github.com/xuliang2024/lowb" target="_blank" rel="noopener">查看今日知乎原文 →</a></div>
 </div></div>
 </section>
@@ -479,11 +504,14 @@ footer p{margin:5px 0}
 <li>星数高 ≠ 赚钱；一年才等到第一个付费用户是真实存在的情况</li>
 </ul></div></section>
 <section><h2><span class="num">8</span>DSH 复核说明</h2>
-<div class="card">本日未进行 DSH 复核（GUI 会话未在线或复核层尚未启用）。以上项目均为<b>机器基线 + 待 DSH 判定</b>，不含可行性与投入建议，请勿直接当作决策依据。</div>
+<div class="card good">
+<p style="font-size:12px;color:#059669;margin-bottom:8px">复核时间 2026-12-23T08:49:06 · DSH 会话基于当日快照人工判断</p>
+<p>DSH 已对具体项目给出可行性判定，详见各项目判定块。</p>
+</div>
 </section>
 <footer>
 <p><b>免责声明</b>：本报告仅作自动化研究与信息整理，不构成投资、副业、创业或任何商业决策建议；数据为平台公开指标的瞬时快照，可能随时间变化，且不保证完整准确。</p>
-<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>机器判定（本日未复核）</b>。</p>
+<p>生成方式：A 段 Windows 计划任务无人值守采集/渲染/推送；B 段 DSH 会话在线时复核。本报告模式：<b>已复核</b>。</p>
 <p>数据日期 2026-12-23 · 生成于 2026-12-23T08:30:54 · 数据源 知乎 / GitHub 趋势 · 低频调用、不绕过平台风控。</p>
 </footer>
 </div></body></html>
